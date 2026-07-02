@@ -1,0 +1,127 @@
+body{
+margin:0;
+background:#f4f4f4;
+font-family:Arial;
+}
+.container{
+padding:30px;
+}
+.header{
+background:orange;
+color:white;
+text-align:center;
+padding:20px;
+border-radius:10px;
+}
+.dashboard{
+display:flex;
+gap:30px;
+margin-top:20px;
+}
+.add-food{
+background:white;
+padding:20px;
+margin-top:20px;
+border-radius:10px;
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.add-food h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.add-food input{
+display:block;
+padding:10px;
+margin:10px 0;
+width:300px;
+}
+.add-food button{
+padding:10px;
+background:orange;
+color:white;
+border:none;
+cursor:pointer;
+}
+.menu{
+flex:2;
+}
+.card{
+display:flex;
+align-items: center;
+padding:20px;
+background:white;
+margin-bottom:20px;
+border-radius:10px;
+}
+.card img{
+width:100px;
+height:100px;
+object-fit:cover;
+border-radius:10px;
+}
+.card-content{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.card-content h3{
+    margin: 0;
+    font-weight: 26px;
+}
+.card-content p{
+    margin-top: 12px;
+    font-size: 18px;
+}
+.card button{
+    width: 100px;
+    height: 33px;
+    font-size: 12px;
+    padding: 4px 8px;
+    border: none;
+    background: orange;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.cart-item{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:15px;
+margin-bottom:15px;
+border-bottom:1px solid #ddd;
+background: white;
+}
+.cart-img{
+width:90px;
+height:80px;
+object-fit:cover;
+border-radius:10px;
+}
+.cart-details{
+flex:1;
+padding-left:20px;
+}
+.cart-details h3{
+margin:0;
+font-size:18px;
+}
+.cart-details p{
+margin-top:8px;
+font-size:16px;
+color:#666;
+}
+.cart button{
+width:80px;
+padding: 2px;
+height:30px;
+background:orange;
+color:white;
+border:none;
+border-radius:8px;
+cursor: pointer;
+}
